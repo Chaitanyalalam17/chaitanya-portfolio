@@ -4,6 +4,45 @@
 
 🌐 **Live Demo:** [Explore FinSight AI](https://chaitanya-portfolio-cc3g2gmgjvd8t9jrqgdvy6.streamlit.app/)
 
+## Dashboard Preview
+
+## Dashboard Preview
+
+### 1. Financial Analytics Dashboard
+
+![FinSight AI Dashboard](projects/finsight-ai/docs/screenshots/dashboard-overview.png)
+
+### 2. Financial KPI Cards
+
+![Financial KPIs](projects/finsight-ai/docs/screenshots/financial-kpis.png)
+
+### 3. Monthly Trends
+
+![Monthly Trends](projects/finsight-ai/docs/screenshots/monthly-trends.png)
+
+### 4. Data Quality
+
+![Data Quality](projects/finsight-ai/docs/screenshots/data-quality.png)
+
+### 5. Anomaly Detection
+
+![Anomaly Detection](projects/finsight-ai/docs/screenshots/anomaly-detection.png)
+
+### 6. Anomaly Analysis
+
+![Anomaly Graphs](projects/finsight-ai/docs/screenshots/anomaly-graphs.png)
+
+### 7. Anomaly Score Distribution
+
+![Anomaly Score Distribution](projects/finsight-ai/docs/screenshots/anomaly-score-distribution.png)
+
+### 8. Explainable AI
+
+![Explainable AI](projects/finsight-ai/docs/screenshots/explainability-overview.png)
+
+### 9. SHAP Analysis
+
+![SHAP Analysis](projects/finsight-ai/docs/screenshots/shap-analysis.png)
 ## Key Features
 
 - **Financial Analytics:** Interactive dashboards for transaction trends and financial KPIs.
