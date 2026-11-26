@@ -3,6 +3,6 @@ finsight_ai:
   outputs:
     dev:
       type: duckdb
-      path: '../data/processed/finsight.duckdb'
+      path: 'data/processed/finsight.duckdb'
       schema: analytics
       threads: 4
