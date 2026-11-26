@@ -1,0 +1,11 @@
+pandas
+numpy
+duckdb
+streamlit
+plotly
+scikit-learn
+pytest
+python-dotenv
+dbt-duckdb
+joblib
+shap
